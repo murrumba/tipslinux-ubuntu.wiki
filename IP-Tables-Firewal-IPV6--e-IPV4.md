@@ -1,0 +1,1 @@
+https://upcloud.com/community/tutorials/configure-iptables-ubuntu/
