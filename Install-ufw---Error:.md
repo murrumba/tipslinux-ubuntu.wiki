@@ -1,0 +1,1 @@
+https://dev.to/delightfullynerdy/bash-ufw-command-not-found-ubuntu-18-04-1agh
